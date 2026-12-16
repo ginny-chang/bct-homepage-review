@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BCT homepage review</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --clay: #efefef;
+    --ink: #0b0d0e;
+    --ash: #191d1f;
+    --charcoal: #3b4144;
+    --blue: #0092d7;
+    --white: #ffffff;
+    --line: rgba(11, 13, 14, .12);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--clay);
+    color: var(--ink);
+    font-family: Poppins, "PingFang TC", "Noto Sans TC", sans-serif;
+    font-weight: 400;
+    line-height: 1.5;
+  }
+  a { color: inherit; }
+  a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+  .top {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    background: rgba(239, 239, 239, .92);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  .top-row {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 18px 28px 12px;
+  }
+  .eyebrow {
+    margin: 0 0 2px;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0;
+    color: var(--charcoal);
+  }
+  h1 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 300;
+    letter-spacing: 0;
+    line-height: 1.15;
+  }
+  .jump {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+  .jump a {
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: var(--white);
+    color: var(--ash);
+  }
+  .jump a:hover { color: var(--blue); }
+  .cols {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    padding: 0 28px 12px;
+  }
+  .cols p {
+    margin: 0;
+    font-size: 13px;
+    font-weight: 600;
+  }
+  .cols span {
+    display: block;
+    font-weight: 400;
+    color: var(--charcoal);
+    font-size: 12px;
+  }
+  .cols .local { color: var(--blue); }
+  main { padding: 8px 28px 72px; }
+  section { padding-top: 28px; scroll-margin-top: 148px; }
+  section h2 {
+    margin: 0 0 12px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0;
+  }
+  .pair {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+  }
+  figure {
+    margin: 0;
+    background: var(--white);
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid var(--line);
+  }
+  figure a { display: block; }
+  img { display: block; width: 100%; height: auto; }
+  figcaption {
+    padding: 8px 12px 10px;
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--charcoal);
+    border-top: 1px solid var(--line);
+  }
+  .pair figure:last-child figcaption { color: var(--blue); }
+  .delta {
+    margin: 12px 0 0;
+    max-width: 78ch;
+    font-size: 14px;
+    color: var(--ash);
+  }
+  .open {
+    margin-top: 48px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+  }
+  .open h2 { font-size: 20px; font-weight: 400; margin-bottom: 8px; }
+  .open ul {
+    margin: 0;
+    padding-left: 18px;
+    max-width: 72ch;
+    color: var(--charcoal);
+    font-size: 14px;
+  }
+  .open li { margin: 6px 0; }
+  .meta {
+    margin-top: 28px;
+    font-size: 12px;
+    color: var(--charcoal);
+  }
+  @media (max-width: 860px) {
+    .top-row { flex-direction: column; align-items: flex-start; }
+    .cols, .pair { grid-template-columns: 1fr; }
+    .cols { display: none; }
+    h1 { font-size: 24px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+</style>
+</head>
+<body>
+  <header class="top">
+    <div class="top-row">
+      <div>
+        <p class="eyebrow">1440 × 900 · 16 Dec 2026</p>
+        <h1>上線站與 Local 並排</h1>
+      </div>
+      <nav class="jump" aria-label="畫面">
+        <a href="#hero">Hero</a>
+        <a href="#story">Story</a>
+        <a href="#services">Services</a>
+        <a href="#team">Team</a>
+        <a href="#open">還沒動的</a>
+      </nav>
+    </div>
+    <div class="cols" aria-hidden="true">
+      <p>上線<span>bct-tpe.github.io</span></p>
+      <p class="local">Local<span>127.0.0.1:8765</span></p>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero">
+      <h2>Hero</h2>
+      <div class="pair">
+        <figure>
+          <a href="live-hero.jpg" target="_blank" rel="noopener"><img src="live-hero.jpg" alt="上線站首頁：米色底、Case Studies、Contact Us"></a>
+          <figcaption>上線</figcaption>
+        </figure>
+        <figure>
+          <a href="local-hero.jpg" target="_blank" rel="noopener"><img src="local-hero.jpg" alt="Local 首頁：白底、Case studies、Contact us、logo 留白較大"></a>
+          <figcaption>Local</figcaption>
+        </figure>
+      </div>
+      <p class="delta">底色從米色改成白。字體改成 Poppins。導覽是 Case studies，按鈕是 Contact us，藍色是 #0092D7。Logo 上下留白是一個 logo 高。</p>
+    </section>
+
+    <section id="story">
+      <h2>Story</h2>
+      <div class="pair">
+        <figure>
+          <a href="live-story.jpg" target="_blank" rel="noopener"><img src="live-story.jpg" alt="上線站故事畫面，小標是全大寫 THE OFFICE"></a>
+          <figcaption>上線</figcaption>
+        </figure>
+        <figure>
+          <a href="local-story.jpg" target="_blank" rel="noopener"><img src="local-story.jpg" alt="Local 故事畫面，小標是 The office"></a>
+          <figcaption>Local</figcaption>
+        </figure>
+      </div>
+      <p class="delta">小標從 THE OFFICE 改成 The office，字距改成 0。內文灰從偏藍改成 Charcoal 淡色。其餘五站的小標同樣改成句首大寫。</p>
+    </section>
+
+    <section id="services">
+      <h2>Services</h2>
+      <div class="pair">
+        <figure>
+          <a href="live-services.jpg" target="_blank" rel="noopener"><img src="live-services.jpg" alt="上線站 Six ways，we can help 是較深的藍"></a>
+          <figcaption>上線</figcaption>
+        </figure>
+        <figure>
+          <a href="local-services.jpg" target="_blank" rel="noopener"><img src="local-services.jpg" alt="Local Six ways，we can help 是 BCT Blue，黏土卡仍在"></a>
+          <figcaption>Local</figcaption>
+        </figure>
+      </div>
+      <p class="delta">we can help 從 #0A7BC4 改成 #0092D7。六張黏土卡留著。卡片的粉彩底色這次沒有改。</p>
+    </section>
+
+    <section id="team">
+      <h2>Team</h2>
+      <div class="pair">
+        <figure>
+          <a href="live-team.jpg" target="_blank" rel="noopener"><img src="live-team.jpg" alt="上線站 Team，high responsibility 是舊藍"></a>
+          <figcaption>上線</figcaption>
+        </figure>
+        <figure>
+          <a href="local-team.jpg" target="_blank" rel="noopener"><img src="local-team.jpg" alt="Local Team，high responsibility 是 BCT Blue"></a>
+          <figcaption>Local</figcaption>
+        </figure>
+      </div>
+      <p class="delta">high responsibility 從 #0C7BC5 改成 #0092D7。標題改成 Poppins 之後略寬，左右標籤比上線站更靠近文字。</p>
+    </section>
+
+    <section class="open" id="open">
+      <h2>還沒動、還能對齊規範</h2>
+      <ul>
+        <li>標題仍是 Bold。規範偏好 Light 或 Regular。</li>
+        <li>部分標題字距是 −0.015em。規範只允許 0 或 −2。</li>
+        <li>服務名稱仍是 title case。SCROLL 和 Coming soon 仍是全大寫。</li>
+        <li>服務卡粉彩、暖米色邊框、方格線、NOVA 米色漸層和紅色粒子、案例卡深藍、偏藍陰影，都還不在 2026 色票裡。</li>
+        <li>服務區句子裡的 emoji 不是線稿圖示。黏土角色照目前的決定留著。</li>
+      </ul>
+      <p class="meta">點圖片可開原尺寸。上線 <a href="https://bct-tpe.github.io/bct-tpe/index.html">bct-tpe.github.io</a> · Local <a href="http://127.0.0.1:8765/">127.0.0.1:8765</a></p>
+    </section>
+  </main>
+</body>
+</html>
